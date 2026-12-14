@@ -1,0 +1,92 @@
+{
+  "browser": "Chrome/159.0.8154.58",
+  "renderer": "WebGL2 skeletal mesh",
+  "url_scheme": "file",
+  "viewport": [
+    1280,
+    800
+  ],
+  "checks": [
+    "Extracted index.html opened over file://",
+    "GPU environment, animated depth shadows and instanced FX",
+    "Field guide, collision toggle and audio gesture",
+    "mere arena, fighter selection, pause and resume",
+    "yard arena, fighter selection, pause and resume",
+    "rift arena, fighter selection, pause and resume",
+    "abbey arena, fighter selection, pause and resume",
+    "Movement, jump, guard and evasion via keyboard",
+    "Single-use special and subsequent normal attack with animated contact",
+    "Kick strikes a lantern through its world-space volume",
+    "31-clip lab, playback pause, replay and skeleton overlay",
+    "Collision-triggered clash, five ordered keys and buffered re-entry",
+    "Void projectile, round reset, two-win match completion and return to setup",
+    "Portrait viewport and full-width arena",
+    "No JavaScript exceptions or external page requests"
+  ],
+  "frame_pacing": {
+    "mere": {
+      "samples": 100,
+      "mean_ms": 21.65,
+      "median_ms": 16.8,
+      "p95_ms": 34.6,
+      "effective_fps": 46.2
+    },
+    "yard": {
+      "samples": 100,
+      "mean_ms": 22.17,
+      "median_ms": 16.8,
+      "p95_ms": 34.8,
+      "effective_fps": 45.1
+    },
+    "rift": {
+      "samples": 100,
+      "mean_ms": 20.67,
+      "median_ms": 16.9,
+      "p95_ms": 34,
+      "effective_fps": 48.4
+    },
+    "abbey": {
+      "samples": 100,
+      "mean_ms": 22.34,
+      "median_ms": 17.1,
+      "p95_ms": 34.9,
+      "effective_fps": 44.8
+    },
+    "live_duel": {
+      "samples": 100,
+      "mean_ms": 25.67,
+      "median_ms": 24.05,
+      "p95_ms": 36.9,
+      "effective_fps": 39.0
+    }
+  },
+  "input_diagnostics": [
+    {
+      "type": "clash choice",
+      "ms": 26.69999998807907
+    },
+    {
+      "type": "clash choice",
+      "ms": 21.399999976158142
+    },
+    {
+      "type": "clash choice",
+      "ms": 25.599999964237213
+    },
+    {
+      "type": "clash choice",
+      "ms": 13.899999976158142
+    },
+    {
+      "type": "clash choice",
+      "ms": 4.5
+    }
+  ],
+  "gpu": {
+    "stage": true,
+    "shadow": true,
+    "particles": true
+  },
+  "exceptions": [],
+  "external_requests": []
+}

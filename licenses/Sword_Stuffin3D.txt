@@ -1,0 +1,16 @@
+Crossguard Short Sword (short-crossguard-sword.glb)
+Author: Stuffin3D (@noobozkurt)
+Sources:
+- https://www.stuffin3d.com
+- https://stuffin3d.itch.io
+- https://sketchfab.com/noobozkurt
+
+License: CC0 1.0 Universal (CC0 1.0) Public Domain Dedication
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Notes:
+- Verified against the Stuffin3D / noobozkurt "Crossguard Short Sword" CC0 release.
+- The local GLB file header contains only generic Blender glTF exporter metadata
+  ("Khronos glTF Blender I/O v5.4.4") with no embedded author string.
+- source/fit_sword_grip.py keeps the textured hilt, pommel, and crossguard, removes
+  the fused scabbard geometry, and procedurally constructs the beveled steel blade.

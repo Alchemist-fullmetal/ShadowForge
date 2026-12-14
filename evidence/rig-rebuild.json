@@ -1,0 +1,46 @@
+{
+  "titan": {
+    "clips": 31,
+    "triangles": 21932,
+    "max_abs_error": {
+      "points": 0.0,
+      "mat": 0.0,
+      "v": 0.0,
+      "n": 0.0,
+      "w": 0.0
+    }
+  },
+  "phantom": {
+    "clips": 31,
+    "triangles": 36020,
+    "max_abs_error": {
+      "points": 0.0,
+      "mat": 0.0,
+      "v": 0.0,
+      "n": 0.0,
+      "w": 0.0
+    }
+  },
+  "viper": {
+    "clips": 31,
+    "triangles": 22528,
+    "max_abs_error": {
+      "points": 0.0,
+      "mat": 0.0,
+      "v": 0.0,
+      "n": 0.0,
+      "w": 0.0
+    }
+  },
+  "void": {
+    "clips": 31,
+    "triangles": 35926,
+    "max_abs_error": {
+      "points": 0.0,
+      "mat": 0.0,
+      "v": 0.0,
+      "n": 0.0,
+      "w": 0.0
+    }
+  }
+}

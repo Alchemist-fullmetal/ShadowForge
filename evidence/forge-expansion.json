@@ -1,0 +1,113 @@
+{
+  "newMotionTypes": [
+    "sword_reverse",
+    "sword_cleave",
+    "head_recoil",
+    "spell_charge",
+    "elbow_rise",
+    "aerial_kick"
+  ],
+  "newRigClips": 24,
+  "totalRigClips": 124,
+  "physicalContactCases": [
+    {
+      "fighter": "titan",
+      "move": "elbow_rise",
+      "gap": 100,
+      "damage": 14
+    },
+    {
+      "fighter": "titan",
+      "move": "elbow_rise",
+      "gap": 550,
+      "damage": 0
+    },
+    {
+      "fighter": "titan",
+      "move": "aerial_kick",
+      "gap": 100,
+      "damage": 15
+    },
+    {
+      "fighter": "titan",
+      "move": "aerial_kick",
+      "gap": 550,
+      "damage": 0
+    },
+    {
+      "fighter": "phantom",
+      "move": "sword_reverse",
+      "gap": 100,
+      "damage": 12
+    },
+    {
+      "fighter": "phantom",
+      "move": "sword_reverse",
+      "gap": 550,
+      "damage": 0
+    },
+    {
+      "fighter": "phantom",
+      "move": "sword_cleave",
+      "gap": 100,
+      "damage": 16
+    },
+    {
+      "fighter": "phantom",
+      "move": "sword_cleave",
+      "gap": 550,
+      "damage": 0
+    },
+    {
+      "fighter": "viper",
+      "move": "elbow_rise",
+      "gap": 100,
+      "damage": 14
+    },
+    {
+      "fighter": "viper",
+      "move": "elbow_rise",
+      "gap": 550,
+      "damage": 0
+    },
+    {
+      "fighter": "viper",
+      "move": "aerial_kick",
+      "gap": 100,
+      "damage": 15
+    },
+    {
+      "fighter": "viper",
+      "move": "aerial_kick",
+      "gap": 550,
+      "damage": 0
+    },
+    {
+      "fighter": "void",
+      "move": "elbow_rise",
+      "gap": 100,
+      "damage": 14
+    },
+    {
+      "fighter": "void",
+      "move": "elbow_rise",
+      "gap": 550,
+      "damage": 0
+    },
+    {
+      "fighter": "void",
+      "move": "aerial_kick",
+      "gap": 100,
+      "damage": 15
+    },
+    {
+      "fighter": "void",
+      "move": "aerial_kick",
+      "gap": 550,
+      "damage": 0
+    }
+  ],
+  "bufferedCombos": 8,
+  "chargeAndHeadReaction": "passed",
+  "scope": "Actual deterministic combat engine and decoded skeletal data; not visual browser verification."
+}

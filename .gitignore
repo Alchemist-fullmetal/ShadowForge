@@ -1,0 +1,22 @@
+# Local & generated clutter
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.zip
+*.log
+
+# Intermediate build cache (~39 MB; regenerate with: python source/build_rig_data.py source/rig-inputs source/rig-data.js)
+source/rig-data.js
+
+# Never commit restricted or unverified raw development inputs
+source/arena-originals/
+source/rig-inputs/*mixamo*
+source/rig-inputs/Elbow Uppercut Combo.fbx
+source/rig-inputs/Flying Kick.fbx
+evidence-baseline/

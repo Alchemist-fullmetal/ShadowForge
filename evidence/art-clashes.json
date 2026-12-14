@@ -1,0 +1,28 @@
+{
+  "cases": 256,
+  "beats": 1280,
+  "attempts": 960,
+  "contact": 960,
+  "misses": 0,
+  "missExamples": [],
+  "distinctClips": [
+    "jab",
+    "elbow_rise",
+    "fightidle",
+    "block",
+    "hook",
+    "cross",
+    "slash",
+    "guard",
+    "sword_cleave",
+    "combo",
+    "sword_reverse",
+    "aerial_kick",
+    "roundkick",
+    "spell_charge"
+  ],
+  "maxRootStep": 3.9565516760974333,
+  "minTime": 4.291666666666667,
+  "maxTime": 4.691666666666666,
+  "scope": "Deterministic engine and skeletal collision tests; not a visual assessment."
+}

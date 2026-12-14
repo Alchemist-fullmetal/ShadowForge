@@ -1,0 +1,22 @@
+{
+  "clips": 31,
+  "facingDirections": 2,
+  "poseChecks": 3352,
+  "maxRenderedCollisionErrorPx": 0.000029108552459037017,
+  "maxFingerRotationError": 0,
+  "sourceLandmarks": {
+    "tipY": 0,
+    "guardY": 0.59,
+    "gripY": 0.716,
+    "pommelY": 0.8500000238418579,
+    "scale": 0.8829384190586271,
+    "centerX": 0.043,
+    "centerZ": -0.003,
+    "scabbardRemoved": true
+  },
+  "meshAxisRange": [
+    -0.11831377075797,
+    0.6321839284388697
+  ],
+  "scope": "CPU checks against real baked geometry and the live engine skinning palette, not browser pixels."
+}

@@ -1,0 +1,301 @@
+{
+  "sampleRate": 24000,
+  "count": 53,
+  "samples": {
+    "punch0": {
+      "seconds": 0.24,
+      "peak": 27851,
+      "rms": 0.13180824062312274
+    },
+    "heavy0": {
+      "seconds": 0.4,
+      "peak": 27851,
+      "rms": 0.14183652201471578
+    },
+    "slash0": {
+      "seconds": 0.24,
+      "peak": 27851,
+      "rms": 0.16148598553475849
+    },
+    "whoosh0": {
+      "seconds": 0.19,
+      "peak": 27851,
+      "rms": 0.16412265818083216
+    },
+    "punch1": {
+      "seconds": 0.24,
+      "peak": 27851,
+      "rms": 0.1486348329405664
+    },
+    "heavy1": {
+      "seconds": 0.4,
+      "peak": 27851,
+      "rms": 0.14991567953557278
+    },
+    "slash1": {
+      "seconds": 0.265,
+      "peak": 27851,
+      "rms": 0.17515828696535207
+    },
+    "whoosh1": {
+      "seconds": 0.215,
+      "peak": 27851,
+      "rms": 0.1406190661772311
+    },
+    "punch2": {
+      "seconds": 0.24,
+      "peak": 27851,
+      "rms": 0.11205121642405404
+    },
+    "heavy2": {
+      "seconds": 0.4,
+      "peak": 27851,
+      "rms": 0.1393456695424912
+    },
+    "slash2": {
+      "seconds": 0.2899583333333333,
+      "peak": 27851,
+      "rms": 0.168791069673927
+    },
+    "whoosh2": {
+      "seconds": 0.24,
+      "peak": 27851,
+      "rms": 0.18106308621736156
+    },
+    "kick": {
+      "seconds": 0.32,
+      "peak": 27851,
+      "rms": 0.12772725119149608
+    },
+    "steel": {
+      "seconds": 0.75,
+      "peak": 27851,
+      "rms": 0.07588827439164268
+    },
+    "steelHeavy": {
+      "seconds": 0.95,
+      "peak": 27851,
+      "rms": 0.08474425303007126
+    },
+    "block": {
+      "seconds": 0.25,
+      "peak": 27851,
+      "rms": 0.13265597076680555
+    },
+    "breach": {
+      "seconds": 0.55,
+      "peak": 27851,
+      "rms": 0.10962413881488203
+    },
+    "evade": {
+      "seconds": 0.26,
+      "peak": 27851,
+      "rms": 0.14722671214442998
+    },
+    "charge": {
+      "seconds": 0.65,
+      "peak": 27851,
+      "rms": 0.17797760751867653
+    },
+    "bolt": {
+      "seconds": 0.48,
+      "peak": 27851,
+      "rms": 0.20785287715772605
+    },
+    "magicHit": {
+      "seconds": 0.45,
+      "peak": 27851,
+      "rms": 0.20767174786302406
+    },
+    "clash": {
+      "seconds": 1.05,
+      "peak": 27851,
+      "rms": 0.07086064844514642
+    },
+    "select": {
+      "seconds": 0.16,
+      "peak": 27851,
+      "rms": 0.17557792832138516
+    },
+    "reveal": {
+      "seconds": 0.6,
+      "peak": 27851,
+      "rms": 0.21440908598270195
+    },
+    "release": {
+      "seconds": 0.45,
+      "peak": 27851,
+      "rms": 0.15686457055571512
+    },
+    "round": {
+      "seconds": 0.8,
+      "peak": 27851,
+      "rms": 0.16577898118406773
+    },
+    "end": {
+      "seconds": 1.1499583333333334,
+      "peak": 27851,
+      "rms": 0.17244862583664558
+    },
+    "elbowSwing": {
+      "seconds": 0.23,
+      "peak": 27851,
+      "rms": 0.1780990567288378
+    },
+    "aerialSweep": {
+      "seconds": 0.38,
+      "peak": 27851,
+      "rms": 0.14951664296530537
+    },
+    "elbowImpact": {
+      "seconds": 0.2899583333333333,
+      "peak": 27851,
+      "rms": 0.149748589368803
+    },
+    "aerialImpact": {
+      "seconds": 0.43,
+      "peak": 27851,
+      "rms": 0.13227209434352455
+    },
+    "reverseWhistle": {
+      "seconds": 0.31,
+      "peak": 27851,
+      "rms": 0.16166771944941358
+    },
+    "unarmedBind": {
+      "seconds": 0.45,
+      "peak": 27851,
+      "rms": 0.10231585181447456
+    },
+    "mere_step0": {
+      "seconds": 0.14,
+      "peak": 27851,
+      "rms": 0.14030621887918304
+    },
+    "mere_step1": {
+      "seconds": 0.14,
+      "peak": 27851,
+      "rms": 0.18567172469728066
+    },
+    "mere_step2": {
+      "seconds": 0.14,
+      "peak": 27851,
+      "rms": 0.18515573884680092
+    },
+    "mere_land": {
+      "seconds": 0.32,
+      "peak": 27851,
+      "rms": 0.13419256570030097
+    },
+    "mere_ambient": {
+      "seconds": 8.0,
+      "peak": 21298,
+      "rms": 0.1368419815985138
+    },
+    "yard_step0": {
+      "seconds": 0.14,
+      "peak": 27851,
+      "rms": 0.14709253902067437
+    },
+    "yard_step1": {
+      "seconds": 0.14,
+      "peak": 27851,
+      "rms": 0.17630107716725882
+    },
+    "yard_step2": {
+      "seconds": 0.14,
+      "peak": 27851,
+      "rms": 0.15414405064748507
+    },
+    "yard_land": {
+      "seconds": 0.32,
+      "peak": 27851,
+      "rms": 0.1225306780926032
+    },
+    "yard_ambient": {
+      "seconds": 8.0,
+      "peak": 21298,
+      "rms": 0.13305501730569164
+    },
+    "rift_step0": {
+      "seconds": 0.14,
+      "peak": 27851,
+      "rms": 0.16430470758856536
+    },
+    "rift_step1": {
+      "seconds": 0.14,
+      "peak": 27851,
+      "rms": 0.13989212630095202
+    },
+    "rift_step2": {
+      "seconds": 0.14,
+      "peak": 27851,
+      "rms": 0.1603475372599357
+    },
+    "rift_land": {
+      "seconds": 0.32,
+      "peak": 27851,
+      "rms": 0.12022212803226763
+    },
+    "rift_ambient": {
+      "seconds": 8.0,
+      "peak": 21298,
+      "rms": 0.14439973388835894
+    },
+    "abbey_step0": {
+      "seconds": 0.14,
+      "peak": 27851,
+      "rms": 0.13148085558711062
+    },
+    "abbey_step1": {
+      "seconds": 0.14,
+      "peak": 27851,
+      "rms": 0.1488473359818147
+    },
+    "abbey_step2": {
+      "seconds": 0.14,
+      "peak": 27851,
+      "rms": 0.16544514945076108
+    },
+    "abbey_land": {
+      "seconds": 0.32,
+      "peak": 27851,
+      "rms": 0.1288241006958543
+    },
+    "abbey_ambient": {
+      "seconds": 8.0,
+      "peak": 21298,
+      "rms": 0.1394064411590217
+    }
+  },
+  "previewOrder": [
+    "mere_step0",
+    "yard_land",
+    "abbey_step0",
+    "whoosh0",
+    "punch0",
+    "heavy1",
+    "kick",
+    "slash1",
+    "steel",
+    "steelHeavy",
+    "block",
+    "breach",
+    "evade",
+    "charge",
+    "bolt",
+    "magicHit",
+    "clash",
+    "select",
+    "reveal",
+    "release",
+    "round",
+    "end",
+    "elbowSwing",
+    "aerialSweep",
+    "elbowImpact",
+    "aerialImpact",
+    "reverseWhistle",
+    "unarmedBind"
+  ]
+}

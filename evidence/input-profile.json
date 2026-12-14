@@ -1,0 +1,21 @@
+{
+  "browser": "Chrome/159.0.8154.58",
+  "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "samples_ms": [
+    25.1,
+    16.3,
+    23.5,
+    19.9,
+    27.8,
+    11.2,
+    52.6,
+    48,
+    20.2,
+    23.9,
+    18.7,
+    23.9
+  ],
+  "median_ms": 23.7,
+  "max_ms": 52.6,
+  "measure": "Delivered keydown to first requestAnimationFrame observer of the attack pose after the game render callback"
+}

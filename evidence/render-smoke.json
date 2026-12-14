@@ -1,0 +1,11 @@
+{
+  "stages": [
+    "mere",
+    "yard",
+    "rift",
+    "abbey"
+  ],
+  "framesPerStage": 72,
+  "canvasCalls": 227101,
+  "scope": "Canvas API stub; validates execution paths and finite numeric coordinates, not pixels, GPU, visual quality or browser performance."
+}

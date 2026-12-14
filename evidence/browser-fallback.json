@@ -1,0 +1,52 @@
+{
+  "browser": "Chrome/159.0.8154.58",
+  "renderer": "Canvas sprite atlas",
+  "url_scheme": "file",
+  "viewport": [
+    1280,
+    800
+  ],
+  "checks": [
+    "Extracted index.html opened over file://",
+    "Field guide, collision toggle and audio gesture",
+    "mere arena, fighter selection, pause and resume",
+    "Movement, jump, guard and evasion via keyboard",
+    "Single-use special and subsequent normal attack with animated contact",
+    "Kick strikes a lantern through its world-space volume",
+    "31-clip lab, playback pause, replay and skeleton overlay",
+    "Collision-triggered clash, five ordered keys and buffered re-entry",
+    "Void projectile, round reset, two-win match completion and return to setup",
+    "Portrait viewport and full-width arena",
+    "No JavaScript exceptions or external page requests"
+  ],
+  "frame_pacing": {},
+  "input_diagnostics": [
+    {
+      "type": "clash choice",
+      "ms": 97.5
+    },
+    {
+      "type": "clash choice",
+      "ms": 83.30000001192093
+    },
+    {
+      "type": "clash choice",
+      "ms": 78.60000002384186
+    },
+    {
+      "type": "clash choice",
+      "ms": 65.40000003576279
+    },
+    {
+      "type": "clash choice",
+      "ms": 60.10000002384186
+    }
+  ],
+  "gpu": {
+    "stage": false,
+    "shadow": false,
+    "particles": false
+  },
+  "exceptions": [],
+  "external_requests": []
+}
