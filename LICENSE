@@ -19,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-Note on Asset Licensing:
-This MIT License applies solely to the original source code, build scripts,
-verification suites, and documentation authored for Shadow Forge. Third-party
-models, animations, textures, and generated visual assets are governed
-separately by THIRD-PARTY-NOTICES.md, ASSET-MANIFEST.json, and licenses/.
